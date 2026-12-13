@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Data and outputs (anchored to repo root)
+/data/
+/results/
+*.feather
+*.npy
+*.npz
+*.zip
+*.z01
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
